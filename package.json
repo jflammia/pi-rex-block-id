@@ -1,0 +1,10 @@
+{
+  "name": "pi-rex-block-id",
+  "version": "0.1.0",
+  "description": "Pi extension: shows the last 6 characters of the Rex block ID in the footer.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["pi-package", "pi-extension", "rex"],
+  "pi": { "extensions": ["./extensions/rex-block-id.ts"] },
+  "peerDependencies": { "@earendil-works/pi-coding-agent": "*" }
+}
